@@ -1,0 +1,170 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  max-width: auto;
+}
+
+body {
+  background: #fff;
+  color: #23272a;
+  line-height: 1.6;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, #5865f2, #404eed);
+  color: white;
+  padding: 60px 10%;
+  flex-wrap: wrap;
+  background-image: url("./Header\ backgrond.png");
+  width: 1700px;
+  height: 500px;
+}
+
+.hero-text {
+  max-width: 600px;
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  margin-bottom: 20px;
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  padding: 12px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn-light {
+  background: white;
+  color: #23272a;
+}
+
+.btn-dark {
+  background: #23272a;
+  color: white;
+}
+
+.hero-img img {
+  max-width: 400px;
+  width: 100%;
+}
+
+.section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 10%;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.section.reverse {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgba(246, 246, 246, 1);
+  width: 1700px;
+}
+
+.section-reverse {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+  background-color: rgba(246, 246, 246, 1);
+  width: 1700px;
+  min-height: auto;
+}
+
+.section-text {
+  flex: 1;
+  min-width: 280px;
+}
+
+.section-text2 {
+  flex: 1;
+  justify-content: center;
+}
+
+.section-text4 {
+  display: block;
+  align-items: center;
+  justify-content: center;
+  padding: 50px 60px;
+  flex: 1;
+}
+
+.section-text h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.section-text p {
+  font-size: 1rem;
+}
+
+.section-img img {
+  width: 600px;
+  height: auto;
+}
+
+.section-img-3 img {
+  display: flex;
+}
+
+.section-img-4 img {
+  display: flex;
+}
+
+.footer {
+  background: #23272a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  width: 1700px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .section.reverse {
+    flex-direction: column;
+  }
+
+  .section-img img {
+    max-width: 300px;
+    margin: 0 auto;
+  }
+}
